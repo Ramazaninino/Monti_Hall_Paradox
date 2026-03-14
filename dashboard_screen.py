@@ -49,7 +49,6 @@ class DashboardScreen(ctk.CTk):
         self.box_games = ctk.CTkFrame(self.card_frame, fg_color='white', corner_radius=8)
         self.box_games.pack(pady=(30, 10))
 
-        # Строгая фиксация ширины прямо в заголовке, чтобы кубик был ровным
         self.lbl_games_title = ctk.CTkLabel(
             self.box_games, text="GAMES", font=("Arial Bold", 9),
             text_color='#8b949e', width=80, anchor="w"
@@ -101,8 +100,6 @@ class DashboardScreen(ctk.CTk):
         self.lbl_win_rate = ctk.CTkLabel(self.win_row, text="Win Rate", font=("Arial Bold", 11), text_color='#8b949e')
         self.lbl_win_rate.grid(row=0, column=1, padx=(8, 0), sticky="s", pady=(0, 6))
 
-        # ИСПРАВЛЕНИЕ: Контейнер для полосы загрузки.
-        # Это не даст карточке сжаться и сломать весь дизайн!
         self.prog_container = ctk.CTkFrame(self.card_frame, fg_color='transparent')
         self.prog_container.pack(pady=(10, 30), padx=30, anchor="w")
 

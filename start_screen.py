@@ -5,7 +5,6 @@ from customtkinter import CTkLabel, set_appearance_mode, CTkImage
 class MontyHallApp(ctk.CTk):
     def __init__(self):
         super().__init__()
-        # В макетах темный дизайн, поэтому используем dark mode
         set_appearance_mode('dark')
         self.title("Start Screen")
         self.geometry("1440x960")
@@ -13,12 +12,11 @@ class MontyHallApp(ctk.CTk):
         self.logo_label = ctk.CTkLabel(self, image=self.logo_img, text="")
         self.logo_label.pack(anchor="nw", padx=20, pady=(20, 0))
 
-        # Большие отступы сверху (pady), чтобы текст оказался в центре
         self.title_label = ctk.CTkLabel(
             self,
             text="The Monty Hall\nParadox",
             font=("Arial Bold", 96),
-            text_color='#ff2a5f'  # Тот самый розово-красный
+            text_color='#ff2a5f'
         )
         self.title_label.pack(pady=(150, 20))
 

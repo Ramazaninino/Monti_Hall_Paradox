@@ -21,18 +21,15 @@ class StaticGameDesign(ctk.CTk):
         self.left_col = ctk.CTkFrame(self.main_wrapper, fg_color='transparent')
         self.left_col.grid(row=0, column=0, sticky="n", padx=(0, 80))
 
-        # 1. БЕЛАЯ КАРТОЧКА: GAME INFO
         self.info_card = ctk.CTkFrame(self.left_col, fg_color='white', corner_radius=15)
         self.info_card.pack(anchor="w",padx=(0,25), pady=(0, 20))
 
-        # ИСПРАВЛЕНИЕ: Задаем ширину 270 прямо в заголовке + anchor="w" прижмет текст влево
         self.info_title = ctk.CTkLabel(
             self.info_card, text="GAME INFO", width=270,
             font=("Arial Bold", 12), text_color="#a0aab5", anchor="w"
         )
         self.info_title.pack(padx=25, pady=(15, 5))
 
-        # Строка: Total Cards
         self.row_total = ctk.CTkFrame(self.info_card, fg_color='transparent')
         self.row_total.pack(anchor="w", padx=25, pady=8)
         self.lbl_total_txt = ctk.CTkLabel(self.row_total, text="Total Cards", font=("Arial", 14), text_color="#a0aab5")
@@ -40,7 +37,6 @@ class StaticGameDesign(ctk.CTk):
         self.lbl_total_val = ctk.CTkLabel(self.row_total, text="3", font=("Arial Bold", 14), text_color="black")
         self.lbl_total_val.grid(row=0, column=1, padx=(120, 0))
 
-        # Строка: Mode
         self.row_mode = ctk.CTkFrame(self.info_card, fg_color='transparent')
         self.row_mode.pack(anchor="w", padx=25, pady=8)
         self.lbl_mode_txt = ctk.CTkLabel(self.row_mode, text="Mode", font=("Arial", 14), text_color="#a0aab5")
@@ -51,7 +47,6 @@ class StaticGameDesign(ctk.CTk):
         )
         self.btn_mode_val.grid(row=0, column=1, padx=(70, 0))
 
-        # Строка: Step
         self.row_step = ctk.CTkFrame(self.info_card, fg_color='transparent')
         self.row_step.pack(anchor="w", padx=25, pady=(8, 15))
         self.lbl_step_txt = ctk.CTkLabel(self.row_step, text="Step", font=("Arial", 14), text_color="#a0aab5")
@@ -64,7 +59,6 @@ class StaticGameDesign(ctk.CTk):
         self.tip_card = ctk.CTkFrame(self.left_col, fg_color='#0e1117', corner_radius=15)
         self.tip_card.pack(anchor="w")
 
-        # ИСПРАВЛЕНИЕ: Задаем ширину 270 прямо в заголовке
         self.tip_title = ctk.CTkLabel(
             self.tip_card, text="● CHOOSE ONE DOOR", width=270,
             font=("Arial Bold", 12), text_color="#ff2b5e", anchor="w"

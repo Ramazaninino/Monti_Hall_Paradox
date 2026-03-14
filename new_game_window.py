@@ -5,7 +5,6 @@ from customtkinter import CTkLabel, set_appearance_mode
 class NewGameWindow(ctk.CTk):
     def __init__(self):
         super().__init__()
-        # Имитируем темный полупрозрачный фон дашборда
         self.configure(fg_color='#2b2b2b')
         self.title("New Game")
         self.geometry("448x800")
@@ -42,7 +41,7 @@ class NewGameWindow(ctk.CTk):
         )
         self.qty_entry.pack(pady=(10, 5), padx=40)
 
-        # Текст-подсказка под вводом (как на скриншоте)
+        # Текст-подсказка под вводом
         self.hint_label = ctk.CTkLabel(
             self.modal,
             text="Standard game uses 3, but more cards increase the paradox\neffect.",
